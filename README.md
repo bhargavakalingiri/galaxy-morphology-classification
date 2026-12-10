@@ -314,8 +314,8 @@ GALAXY_MORPHOLOGY_CLASSIFICATION/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd GALAXY_MORPHOLOGY_CLASSIFICATION
+git clone https://github.com/bhargavakalingiri/galaxy-morphology-classification.git
+cd galaxy-morphology-classification
 ```
 
 ### 2. Create a virtual environment
@@ -332,10 +332,13 @@ Activate it on Windows PowerShell:
 
 ### 3. Install dependencies
 
-```bash
 python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
+
+# Install PyTorch with CUDA 12.8 (NVIDIA GPU)
+python -m pip install torch==2.10.0+cu128 torchvision==0.25.0+cu128 --index-url https://download.pytorch.org/whl/cu128
+
+# Install the remaining dependencies
+python -m pip install -r requirements.txt
 
 The PyTorch installation should use a compatible build for the target machine's CUDA environment or CPU.
 

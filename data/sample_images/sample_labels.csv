@@ -1,0 +1,11 @@
+filename,class_id,actual_class,original_dataset_index
+galaxy_class_0.png,0,Disturbed Galaxies,87
+galaxy_class_1.png,1,Merging Galaxies,2605
+galaxy_class_2.png,2,Round Smooth Galaxies,4959
+galaxy_class_3.png,3,In-between Round Smooth,7567
+galaxy_class_4.png,4,Cigar Shaped Smooth,7778
+galaxy_class_5.png,5,Barred Spiral Galaxies,8984
+galaxy_class_6.png,6,Unbarred Tight Spiral,10307
+galaxy_class_7.png,7,Unbarred Loose Spiral,12955
+galaxy_class_8.png,8,Edge-on without Bulge,15433
+galaxy_class_9.png,9,Edge-on with Bulge,16300

@@ -1,0 +1,19 @@
+                         precision    recall  f1-score   support
+
+     Disturbed Galaxies       0.46      0.53      0.50       162
+       Merging Galaxies       0.84      0.74      0.79       278
+  Round Smooth Galaxies       0.82      0.95      0.88       397
+In-between Round Smooth       0.84      0.89      0.87       304
+    Cigar Shaped Smooth       0.46      0.92      0.61        50
+ Barred Spiral Galaxies       0.91      0.72      0.80       307
+  Unbarred Tight Spiral       0.70      0.73      0.71       275
+  Unbarred Loose Spiral       0.74      0.58      0.65       394
+  Edge-on without Bulge       0.91      0.86      0.88       213
+     Edge-on with Bulge       0.88      0.93      0.91       281
+
+               accuracy                           0.78      2661
+              macro avg       0.76      0.79      0.76      2661
+           weighted avg       0.79      0.78      0.78      2661
+
+Test Accuracy: 0.7847
+Test Macro F1: 0.7606
